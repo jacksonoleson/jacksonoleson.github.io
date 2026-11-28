@@ -15,7 +15,7 @@
       role: "Machine Learning Engineer"
       highlights:
         - "Fine-tuned Small Language Models on domain-specific data for real-time recommendations."
-        - "Implemented graph-based retrieval systems for more holistic answers; achieved a 72% win rate over regular RAG on answer comprehensiveness."
+        - "Implemented graph-based retrieval systems for more holistic answers; achieved a 72% win rate over classical RAG on answer comprehensiveness."
         - "Explored RNN implementations to retain temporal context and enhance recommendation accuracy."
     - period: "January 2024 — August 2024"
       initials: "AP"
